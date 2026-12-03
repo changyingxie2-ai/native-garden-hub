@@ -116,10 +116,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="my-8 p-4 sm:p-5 rounded-2xl bg-[#142219] border border-[#233529] text-xs text-[#95AEA1] leading-relaxed space-y-2">
           <div className="flex items-center gap-2 text-[#E8C26E] font-bold">
             <AlertCircle className="w-4 h-4 shrink-0" />
-            <span>Important Independence & Non-Affiliation Disclaimer</span>
+            <span>Important Independence &amp; Academic Prototype Disclaimer</span>
           </div>
+          <p className="text-[#E0EBE4]">
+            This website is a student-created prototype developed for an academic assessment at Flinders University. The business, products and services presented are fictional and are not available for purchase or commercial engagement. This website is intended for educational purposes only.
+          </p>
           <p>
-            This website is an independent educational and student project concept for a proposed "Bunnings Native Garden Starter Hub" in Adelaide, Australia. This is not an official Bunnings website. It is not affiliated with, sponsored by, or endorsed by Bunnings Group Limited or Wesfarmers Limited. No official Bunnings logos or trademarks are used.
+            This website is an independent educational and student project concept for a proposed &ldquo;Bunnings Native Garden Starter Hub&rdquo; in Adelaide, Australia. This is not an official Bunnings website. It is not affiliated with, sponsored by, or endorsed by Bunnings Group Limited or Wesfarmers Limited. No official Bunnings logos or trademarks are used.
           </p>
           <p>
             Product cards shown are illustrative sample concepts only; this site does not claim live store pricing, stock availability, or endorse specific third-party retail products. Botanical suggestions are for general guidance; individual plant performance depends on site microclimates, pot sizes, aspect, and soil drainage. Visitors must check plant information with qualified local horticulturists before purchase.

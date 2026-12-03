@@ -89,7 +89,7 @@ export const ContactSection: React.FC = () => {
             </div>
 
             <div className="p-4 rounded-xl bg-[#FAF8F5] border border-[#E0D8CB] text-xs text-[#6B7D71] leading-relaxed">
-              <strong>Notice:</strong> This is an independent concept demonstration. While we love gardening in Adelaide, specific plant diagnostic issues should always be inspected in-person by certified South Australian plant experts.
+              <strong>Demonstration Notice:</strong> This contact form is a demonstration only. It does not collect, store, or submit your details to an email address or external service. Specific plant diagnostic issues should always be inspected in-person by certified South Australian plant experts.
             </div>
           </div>
 
@@ -103,10 +103,10 @@ export const ContactSection: React.FC = () => {
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold text-[#1E3A2B]">
-                    Thank You, {formData.name}!
+                    Demo Preview Complete, {formData.name}
                   </h3>
                   <p className="text-sm text-[#4D6054] max-w-md mx-auto leading-relaxed">
-                    Your message has been received. Thank you for supporting the concept of accessible native gardening in Adelaide!
+                    This form is a demonstration only—no personal information was collected, saved, or sent to any email address or external service.
                   </p>
                   <div className="pt-4">
                     <button
@@ -218,14 +218,17 @@ export const ContactSection: React.FC = () => {
                     />
                   </div>
 
-                  <div className="pt-2">
+                  <div className="pt-2 space-y-2.5">
                     <button
                       type="submit"
                       className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#2E5A44] hover:bg-[#234635] active:bg-[#1A3427] rounded-xl shadow-xs transition-colors cursor-pointer"
                     >
                       <Send className="w-4 h-4" />
-                      <span>Submit Message</span>
+                      <span>Preview Demo Submission</span>
                     </button>
+                    <p className="text-xs text-[#6B7D71]">
+                      Demonstration form only: entries stay in your browser temporarily and are never sent to an email address or external server.
+                    </p>
                   </div>
                 </form>
               )}
